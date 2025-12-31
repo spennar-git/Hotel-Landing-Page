@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities | The Aura Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('spa.jpg') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: #fff;
+            font-size: 3rem;
+        }
+
+        .facility-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 0;
+        }
+
+        .facility-text {
+            padding: 4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #fff;
+        }
+
+        .facility-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .facility-block:nth-child(even) .facility-img {
+            order: 2;
+        }
+
+        .facility-block:nth-child(even) .facility-text {
+            order: 1;
+        }
+
+        @media(max-width:768px) {
+            .facility-block {
+                grid-template-columns: 1fr;
+            }
+
+            .facility-block:nth-child(even) .facility-img {
+                order: 0;
+            }
+
+            .facility-block:nth-child(even) .facility-text {
+                order: 0;
+            }
+
+            .facility-text {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html" style="color:#fff; text-decoration:none;">THE AURA</a></div>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="rooms.html">Rooms & Suites</a></li>
+                    <li><a href="facilities.html" class="active">Facilities</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Facilities & Services</h1>
+        </div>
+    </section>
+
+
+    <div class="facility-block reveal">
+        <div class="facility-img">
+            <img src="dining_chef.jpg" alt="Fine Dining Preparation">
+        </div>
+        <div class="facility-text">
+            <h3>Exquisite Dining</h3>
+            <p style="color:var(--text-light); margin-top:1rem;">Experience a culinary journey at our signature
+                restaurant, 'Lumina'. Our world-class chefs prepare dishes using the finest local ingredients. From
+                breakfast to dinner, enjoy a sophisticated atmosphere and exceptional service.</p>
+        </div>
+    </div>
+
+
+    <div class="facility-block">
+        <div class="facility-text">
+            <h3>Wellness Spa</h3>
+            <p style="color:var(--text-light); margin-top:1rem;">Rejuvenate your body and mind at The Aura Spa. We offer
+                a range of treatments including massages, facials, and body scrubs. Our facilities include a sauna,
+                steam room, and relaxation lounge.</p>
+        </div>
+        <div class="facility-img">
+            <img src="spa.jpg" alt="Luxury Spa">
+        </div>
+    </div>
+
+
+    <div class="facility-block">
+        <div class="facility-img">
+            <img src="hero_bg.jpg" alt="Fitness Center" style="filter: grayscale(100%);">
+        </div>
+        <div class="facility-text">
+            <h3>Fitness Center</h3>
+            <p style="color:var(--text-light); margin-top:1rem;">Stay active in our state-of-the-art fitness center,
+                equipped with modern cardio machines, free weights, and personal training services. Open 24/7 for your
+                convenience.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p>&copy; 2024 The Aura Hotel.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

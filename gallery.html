@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | The Aura Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            background-color: var(--dark-bg);
+            padding-top: 120px;
+            padding-bottom: 3rem;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: #fff;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            padding-bottom: 5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            height: 300px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.5rem;
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <header style="background-color: var(--dark-bg);">
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html" style="color:#fff; text-decoration:none;">THE AURA</a></div>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="rooms.html">Rooms & Suites</a></li>
+                    <li><a href="facilities.html">Facilities</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Photo Gallery</h1>
+            <p style="color: #aaa;">A glimpse into the world of The Aura</p>
+        </div>
+    </section>
+
+    <div class="container gallery-grid">
+        <div class="gallery-item">
+            <img src="hero_bg.jpg" alt="Hotel Exterior">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="dining_chef.jpg" alt="Chef Plating">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="room_deluxe.jpg" alt="Deluxe Room">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="dining_indian.jpg" alt="Indian Cuisine">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="restaurant.jpg" alt="Restaurant Ambience">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="amenity_wardrobe.jpg" alt="Spacious Wardrobe">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="spa.jpg" alt="Luxury Spa">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="dining_pasta.jpg" alt="Gourmet Pasta">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="gallery-item">
+            <img src="amenity_luggage.jpg" alt="Travel in Style">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2024 The Aura Hotel.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
